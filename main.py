@@ -1,11 +1,7 @@
-import os 
 from dotenv import load_dotenv
 load_dotenv()
 
-CSV_PATH = os.getenv("CSV_PATH")
+# Specifichiamo la cartella 'handlers', poi il file, poi la funzione corretta
+from handlers.handler_guess_game import play_game_test
 
-variabile = "ciao"
-def function ():
-    print(CSV_PATH)
-
-function()
+play_game_test()
